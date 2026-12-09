@@ -10,7 +10,7 @@ export default function Support() {
       <h1>YellowShifts support</h1>
       <p>
         For help with the worker app, contact{' '}
-        <a href="mailto:founder@darb.co.il">founder@darb.co.il</a>.
+        <a href="mailto:nouraldenmousa.is@gmail.com">nouraldenmousa.is@gmail.com</a>.
       </p>
       <p>
         Include your station name, device model, app version, approximate time of the problem and a

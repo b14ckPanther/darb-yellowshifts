@@ -230,7 +230,7 @@ processing is not automatically exempt from store collection/sharing definitions
 
 No in-repo privacy policy route/text or verified support URL/contact found for the product.
 Existing landing URLs respond 200; they are not substitutes for a privacy policy.
-`founder@darb.co.il` is the known Apple account address, not automatically an approved support mailbox.
+The Apple account address is not automatically an approved support mailbox.
 Do not invent /privacy or /support links in store metadata until published and checked.
 
 Required policy topics: controller/employer roles, contact, account and work data, attendance and
@@ -488,7 +488,7 @@ marketing site. Prepared public routes, locally verified HTTP 200 without login:
 
 - Planned privacy: `https://paz.darb.co.il/privacy/yellowshifts`
 - Planned support: `https://paz.darb.co.il/support/yellowshifts`
-- Owner explicitly approved public mailbox: `founder@darb.co.il`.
+- Owner explicitly approved public mailbox: `nouraldenmousa.is@gmail.com`.
 
 These URLs are NOT claimed live: deploy and check before entering them as published store URLs.
 Policy covers account/work records/corrections, device identifiers/push, scan-time location, optional
@@ -507,7 +507,7 @@ them as active. Internal testers can start with read-only checks while isolated 
 
 Suggested beta description: “YellowShifts helps station workers view shifts, submit availability,
 review attendance and work hours, and receive work updates. Accounts are provisioned by station
-administrators.” Feedback email: founder@darb.co.il. What to Test: login, schedule times/overnights,
+administrators.” Feedback email: nouraldenmousa.is@gmail.com. What to Test: login, schedule times/overnights,
 availability save, hours, inbox and push taps in all app states; log out/account isolation next.
 No second device or physical station tag currently available; two-device/NFC/geofence QA remains
 pending. No pass is inferred from unit tests.

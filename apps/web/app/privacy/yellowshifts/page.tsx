@@ -70,7 +70,7 @@ export default function Privacy() {
         Retention depends on the record, employer requirements and service-provider settings; no
         fixed deletion period is promised here. Logging out does not delete work records. Ask your
         station administrator about record corrections or account access. For privacy, access or
-        deletion requests, contact <a href="mailto:founder@darb.co.il">founder@darb.co.il</a>. We
+        deletion requests, contact <a href="mailto:nouraldenmousa.is@gmail.com">nouraldenmousa.is@gmail.com</a>. We
         may need to verify your identity and coordinate with your employer before acting on a
         request.
       </p>

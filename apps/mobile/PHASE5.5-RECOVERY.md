@@ -38,7 +38,7 @@ EAS still receives signing material to sign the build. Never include it in Git.
 
 ## Stop 1: Apple Portal inventory — owner interaction required now
 
-1. Open https://developer.apple.com/account/ and sign in as founder@darb.co.il privately.
+1. Open https://developer.apple.com/account/ and sign in with the Apple Developer account privately.
 2. Confirm the paid team appears and any membership agreement required for access is accepted.
 3. Open Certificates, Identifiers & Profiles → Certificates.
 4. Look for an unexpired **Apple Distribution** certificate. Do not revoke it. If one
@@ -57,7 +57,7 @@ If Portal login fails too, resolve that Apple account issue before creating cert
 
 1. Open macOS Keychain Access. Select login keychain.
 2. Keychain Access → Certificate Assistant → Request a Certificate From a Certificate Authority.
-3. Email: founder@darb.co.il. Common Name: YellowShifts Distribution. CA Email: blank.
+3. Email: <Apple Developer account email>. Common Name: YellowShifts Distribution. CA Email: blank.
    Select Saved to disk. Save CSR inside `apps/mobile/credentials/`.
 4. Apple Portal → Certificates → + → Apple Distribution → Continue → upload that CSR.
 5. Download the .cer into credentials/ and double-click to install it.
